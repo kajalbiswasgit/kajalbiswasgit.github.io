@@ -95,8 +95,10 @@
     position: absolute; right: 9%; bottom: 0; height: 92%; aspect-ratio: 3/4;
     display: grid; place-items: end center;
   }
-  .hero-photo img { height: 100%; width: 100%; object-fit: cover; object-position: top;
-    -webkit-mask-image: linear-gradient(to top, transparent 0, #000 18%); mask-image: linear-gradient(to top, transparent 0, #000 18%); }
+  .hero-photo img { height: 100%; width: 100%; object-fit: cover; object-position: 50% 20%;
+    filter: contrast(1.05) saturate(1.05);
+    -webkit-mask-image: radial-gradient(ellipse 50% 70% at 55% 50%, #000 45%, transparent 98%);
+    mask-image: radial-gradient(ellipse 50% 70% at 55% 50%, #000 45%, transparent 98%); }
   .hero-photo .initials {
     width: 78%; aspect-ratio: 1; border-radius: 50%; margin-bottom: 18%;
     display: grid; place-items: center; font-family: "Archivo Black"; font-size: clamp(60px, 9vw, 130px);
@@ -283,14 +285,13 @@
         </svg>
 
         <div class="hero-photo">
-          <!-- Put your photo at assets/profile.png (transparent PNG looks best). Initials show until then. -->
-          <img src="assets/profile.png" alt="Kajal Biswas" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'initials',textContent:'KB'}))" />
+          <img src="assets/profile.jpg" alt="Kajal Biswas" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'initials',textContent:'KB'}))" />
         </div>
 
         <div class="hero-content">
-          <span class="eyebrow">Quality Assurance &middot; Test Automation</span>
+          <span class="eyebrow">Manual &middot; Automation &middot; API Testing</span>
           <h1 class="display">Kajal<br/>Biswas<span class="dot">.</span></h1>
-          <div class="role">QA Automation Engineer <span class="sep">/</span> Manual &amp; API Testing</div>
+          <div class="role">QA Engineer <span class="sep">/</span> SDET</div>
           <p class="lead">I break things before your users do. Selenium &amp; Pytest automation, OTT and cloud platform testing, and clear bug reports developers love.</p>
           <div class="hero-actions">
             <a href="#projects" class="btn btn-red">View My Work &rarr;</a>
@@ -367,7 +368,7 @@
         <h2 class="display">About<br/>Kajal<span class="dot">.</span></h2>
         <div class="about-card">
           <!-- EDIT: your own intro -->
-          <p>I'm a QA Automation Engineer who builds reliable test suites and finds the bugs that matter. I work across cloud platforms and OTT products, covering web, mobile and TV apps, and I write clear, reproducible Jira tickets so developers can fix issues fast.</p>
+          <p>I'm a QA Engineer and SDET who builds reliable test suites and finds the bugs that matter. I work across cloud platforms and OTT products, covering web, mobile and TV apps, and I write clear, reproducible Jira tickets so developers can fix issues fast.</p>
           <div class="chips">
             <span class="chip">Test Automation</span><span class="chip">Regression</span><span class="chip">Smoke Testing</span>
             <span class="chip">API Testing</span><span class="chip">Bug Reporting</span><span class="chip">Cross-Platform QA</span>
@@ -381,7 +382,7 @@
           <line x1="75" y1="6" x2="140" y2="74" stroke="#777" stroke-width="2" />
         </svg>
         <div class="frame"><div class="inner">
-          <img src="assets/about.jpg" alt="Kajal Biswas" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'initials',textContent:'KB'}))" />
+          <img src="assets/profile.jpg" alt="Kajal Biswas" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'initials',textContent:'KB'}))" />
         </div></div>
         <div class="frame-caption">Breaking things, professionally</div>
       </div>
@@ -431,12 +432,11 @@
       <div class="contact-box reveal">
         <h3 class="display" style="font-size:28px">Have a product that needs testing?</h3>
         <p>Let's make sure it works for every user, on every screen.</p>
-        <!-- EDIT: put your email, GitHub and LinkedIn links -->
-        <a href="mailto:your-email@example.com" class="btn btn-red">Say Hello &rarr;</a>
+        <a href="mailto:Kajalbiswascse@gmail.com" class="btn btn-red">Say Hello &rarr;</a>
+        <p style="margin:18px 0 0;font-size:14px">Kajalbiswascse@gmail.com</p>
         <div class="socials">
-          <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="assets/Kajal_Biswas_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a href="https://github.com/kajalbiswasgit" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/kajal-biswas-323822205" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </div>
     </div>
