@@ -63,6 +63,8 @@
   .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
   .logo { font-family: "Archivo Black"; font-size: 20px; display: flex; align-items: center; gap: 8px; }
   .logo span { width: 10px; height: 10px; border-radius: 50%; background: var(--red); box-shadow: 0 0 14px var(--red); }
+  .logo em { font-family: "Inter"; font-style: normal; font-weight: 500; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--red-soft); padding-left: 10px; margin-left: 2px; border-left: 1px solid rgba(255,255,255,.2); }
+  @media (max-width: 420px) { .logo { font-size: 17px; } .logo em { font-size: 11px; letter-spacing: 1px; padding-left: 8px; } }
   .nav-links { display: flex; gap: 28px; font-size: 13px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--muted); }
   .nav-links a { position: relative; transition: color .2s; }
   .nav-links a:hover, .nav-links a.active { color: var(--text); }
@@ -252,7 +254,7 @@
 <!-- ============ NAVBAR ============ -->
 <header>
   <nav class="container nav">
-    <a href="#home" class="logo"><span></span>KAJAL.QA</a>
+    <a href="#home" class="logo"><span></span>Kajal Biswas<em>QA Engineer</em></a>
     <div class="nav-links" id="navLinks">
       <a href="#home" class="active">Home</a>
       <a href="#projects">Projects</a>
